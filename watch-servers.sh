@@ -31,8 +31,8 @@ docker ps --format "{{.Ports}}" | tr "," "\n" | sed -E "s/^ *//; /^:::/d; s/^0\.
 EOF
 )
 
-TOP_HOSTS=(gpsServer1 gpsServer2 gpsServer3)
-BOTTOM_HOST="gpsLanding"
+TOP_HOSTS=(gps-server-a gps-server-b gps-server-c)
+BOTTOM_HOST="gps-landing"
 
 T="tmux -L $SOCK"
 
